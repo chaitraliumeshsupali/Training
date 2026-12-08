@@ -1,3 +1,2 @@
 staging
 second line
-third line
